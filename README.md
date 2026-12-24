@@ -1,16 +1,14 @@
-## Hi there 👋
+# Howdy, I'm Alexandra-Reid-305
 
-<!--
-**Alexandra-Reid-305/Alexandra-Reid-305** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer who loves reading papers and notebooks
 
-Here are some ideas to get you started:
+**Things I build with:** JavaScript & React, C & Linux, Python & FastAPI, Python & Flask, SQL, Rust, Ruby
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Spoken languages
+
+- Speaks Romanian
+
+### These days
+
+- 🔨 Building a home lab setup
+- 🧪 Exploring Python
